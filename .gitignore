@@ -26,7 +26,8 @@ migrate_working_dir/
 # The .vscode folder contains launch configuration and tasks you configure in
 # VS Code which you may wish to be included in version control, so this line
 # is commented out by default.
-#.vscode/
+.vscode/
+*.code-workspace
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -64,6 +65,8 @@ android/.settings/
 android/app/release/
 android/app/profile/
 android/app/debug/
+android/app/google-services.json
+android/app/google-services.json.bak
 
 # iOS
 ios/Flutter/App.framework
@@ -77,15 +80,21 @@ ios/Runner.xcworkspace/
 ios/Profile/
 ios/Release/
 ios/DerivedData/
+ios/GoogleService-Info.plist
+ios/GoogleService-Info.plist.bak
 
 # macOS
 macos/Flutter/ephemeral/
 macos/Pods/
 macos/build/
+macos/Runner/GoogleService-Info.plist
 
 # Windows
 windows/Flutter/ephemeral/
 windows/build/
+windows/Runner/Release/
+windows/Runner/Debug/
+
 
 # Linux
 linux/Flutter/ephemeral/
@@ -94,9 +103,7 @@ linux/build/
 # Web
 web/.dart_tool/
 web/build/
-
-# VS Code
-.vscode/
+web/firebase-messaging-sw.js
 
 # Generated files
 pubspec.lock
@@ -107,3 +114,32 @@ test/.test_coverage.dart
 google-services.json
 GoogleService-Info.plist
 .env
+
+# Assets
+assets/temp/
+assets/cache/
+assets/generated/
+*.psd
+*.xcf
+*.ai
+
+#  Firebase / Env / Secrets
+.env.*
+firebase.json
+*.keystore
+*.jks
+*.p12
+*.pem
+*.crt
+*.cer
+*.key
+*.mobileprovision
+*.xcarchive
+*.xcuserstate
+*.xcworkspace
+
+# Logs / Backups / Misc
+*.old
+*.orig
+*.DS_Store
+Thumbs.db

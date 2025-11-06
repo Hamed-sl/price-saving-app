@@ -11,9 +11,6 @@ pluginManagement {
     includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
 
     repositories {
-//        maven { url = uri("https://dev-mirror.hamedslogin.workers.dev/google") }
-//        maven { url = uri("https://dev-mirror.hamedslogin.workers.dev/google2") }
-//        maven { url = uri("https://dev-mirror.hamedslogin.workers.dev/google3") }
         google()
         mavenCentral()
         gradlePluginPortal()
