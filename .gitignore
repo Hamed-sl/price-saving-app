@@ -11,6 +11,11 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+*.lock
+*.tmp
+*.temp
+\*.DS_Store
+*.bak
 
 # IntelliJ related
 *.iml
@@ -34,6 +39,11 @@ migrate_working_dir/
 /coverage/
 /android/app/my-release-key.jks
 key.properties
+.packages
+build/
+.flutter-plugins
+.flutter-versions
+generated_plugin_registrant.dart
 
 # Symbolication related
 app.*.symbols
@@ -45,3 +55,55 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/.settings/
+android/app/release/
+android/app/profile/
+android/app/debug/
+
+# iOS
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/.symlinks/
+ios/Pods/
+ios/build/
+ios/Runner.xcworkspace/
+ios/Profile/
+ios/Release/
+ios/DerivedData/
+
+# macOS
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/build/
+
+# Windows
+windows/Flutter/ephemeral/
+windows/build/
+
+# Linux
+linux/Flutter/ephemeral/
+linux/build/
+
+# Web
+web/.dart_tool/
+web/build/
+
+# VS Code
+.vscode/
+
+# Generated files
+pubspec.lock
+coverage/
+test/.test_coverage.dart
+
+# Firebase & Secrets
+google-services.json
+GoogleService-Info.plist
+.env
